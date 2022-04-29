@@ -6,12 +6,12 @@ npm run dev
 
 ## Crear Repositorio local
 
-git init 
-git add .
-git commit -m "first commit"
-git branch -M main
+1. git init 
+2. git add .
+3. git commit -m "first commit"
+4. git branch -M main
 
 ## Subir a repositorio remoto
 
-git remote add origin https://github.com/pecoranet/demo-ShortUrl.git
-git push -u origin main
+1. git remote add origin https://github.com/pecoranet/demo-ShortUrl.git
+2. git push -u origin main
